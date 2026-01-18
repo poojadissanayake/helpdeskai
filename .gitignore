@@ -1,0 +1,24 @@
+# Java / Spring Boot
+target/
+*.class
+*.log
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Mac
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
